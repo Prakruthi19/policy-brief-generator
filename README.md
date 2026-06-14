@@ -34,10 +34,7 @@ for bias and logical gaps, and writes a clean one-page brief.
 ## Demo
 
 > 🎥 _Walkthrough recording coming soon._
->
-> <!-- To add it: drop your file at `docs/demo.gif`, then uncomment the line
->      below and delete this note. -->
-> <!-- ![Policy Brief Generator demo](docs/demo.gif) -->
+> [Policy Brief Generator demo](docs/demo.gif)
 
 ---
 
