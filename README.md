@@ -16,10 +16,28 @@ A multi-agent AI system that generates professional, audience-tailored policy
 briefs on any social issue. Built with the **OpenAI Agents SDK** and a **Gradio**
 web UI.
 
+[![Live Demo](https://img.shields.io/badge/🤗%20Live%20Demo-Hugging%20Face%20Spaces-yellow)](https://huggingface.co/spaces/Prakruthi/policy-brief-generator)
+&nbsp;[![Source](https://img.shields.io/badge/Source-GitHub-181717?logo=github)](https://github.com/Prakruthi19/policy-brief-generator)
+
+**▶️ Try it live:** https://huggingface.co/spaces/Prakruthi/policy-brief-generator
+
 Give it a social issue (e.g. *"healthcare access in rural areas"*) and a target
 audience (*Legislators*, *Community*, or *Press*), and a pipeline of four
 specialized agents researches the topic, frames it for the audience, audits it
 for bias and logical gaps, and writes a clean one-page brief.
+
+> **Bring your own key:** the live demo runs on *your* OpenAI API key, entered in
+> the UI. It is used only for that session and never stored.
+
+---
+
+## Demo
+
+> 🎥 _Walkthrough recording coming soon._
+>
+> <!-- To add it: drop your file at `docs/demo.gif`, then uncomment the line
+>      below and delete this note. -->
+> <!-- ![Policy Brief Generator demo](docs/demo.gif) -->
 
 ---
 
